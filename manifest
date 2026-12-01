@@ -264,4 +264,4 @@ src.repo=
 taskDoc=
 taskType=Transcription factor analysis
 userid=ted
-version=Update to docker container v 18.0
+version=Updated to tfsites docker container v20.1.
